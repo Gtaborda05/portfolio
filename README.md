@@ -8,8 +8,7 @@
 ## About me
 <img width="1086" height="1448" alt="image" src="https://github.com/user-attachments/assets/329af5de-81fe-4096-be46-8b6cba1be0ae" />
 
-<!-- Mission 1: replace the line below with 2 or 3 sentences about you. -->
-(Write two or three sentences about yourself: what you study, what you enjoy, and the job you would like one day.)
+
 I'm currently at the University of Delaware studying accounting and business analytics. During the summers I work with the Rehoboth Beach Patrol, and in the future I would like to be a CPA.
 ## My skills
 
