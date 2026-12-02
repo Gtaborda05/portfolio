@@ -26,7 +26,7 @@ I'm currently at the University of Delaware studying accounting and business ana
 
 <!-- Mission 2: this link works once you create projects/project-1.md -->
 - [My first project](projects/project-1.md)
-
+- [My second project](projects/project-2.md)
 ## Contact
 - Email: ggtaborda05@gmail.com
 - LinkedIn: https://www.linkedin.com/in/gabriel-taborda/
