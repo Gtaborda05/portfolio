@@ -12,15 +12,7 @@
 I'm currently at the University of Delaware studying accounting and business analytics. During the summers I work with the Rehoboth Beach Patrol, and in the future I would like to be a CPA.
 ## My skills
 
-<!-- Mission 1: change each number. 1 = just starting, 5 = expert. -->
 
-| Skill | My level (1–5) |
-| --- | --- |
-| Excel | 5 |
-| Python | 2 |
-| Data visualization | 5 |
-| Machine learning | 3 |
-| Presenting to a team | 3 |
 
 ## My projects
 
